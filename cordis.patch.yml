@@ -1,0 +1,8 @@
+# dsh-playwright-native bundle layer.
+# Registers the native Playwright CLI as one passthrough `playwright` tool.
+- insert:
+    - id: playwright-native
+      name: dsh-playwright-native
+      config:
+        command: playwright
+        timeoutMs: 600000
